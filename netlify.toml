@@ -3,9 +3,7 @@
   publish = ".next"
 
 [build.environment]
-  NODE_VERSION = "20" # Pakai Node.js 20 (rekomendasi untuk Next.js terbaru)
+  NODE_VERSION = "20"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
-  [plugins.inputs]
-    generateStaticPages = true
